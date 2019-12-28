@@ -1,4 +1,4 @@
-### SBIG parallel port cameras
+Status: **working** with modified sbig-parport device driver
 
 The motivation for this project was to support SBIG parallel port astronomy
 cameras.  SBIG provided a Linux device driver that basically bit-bangs their
