@@ -1,0 +1,1 @@
+Welcome to the pi-parport wiki!
