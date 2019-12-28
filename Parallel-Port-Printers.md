@@ -1,5 +1,7 @@
 ### [HP Deskjet 1220C](http://www.farnell.com/datasheets/17727.pdf)
 
+Status: **tentatively working**
+
 Hardware used: v1 milled prototype
 Date: 6 Aug 2017
 
