@@ -7,9 +7,9 @@ it to use the parport stack so it didn't need to hardwire the legacy PC port
 addresses.  That made it possible to use on non-PC hardware, provided there
 was a parport driver available.
 
-To use, go over to the sbig driver directory, follow instructions for
-installing its udev rules, then after loading the `parport` and `parport-gpio`
-modules,
+To use, clone the [sbig-parport](https://github.com/garlick/sbig-parport) repo.
+Follow instructions for installing the udev rules, then after loading the `parport`
+and `parport-gpio` modules,
 ```
 $ sudo insmod sbiglpt.ko
 ```
