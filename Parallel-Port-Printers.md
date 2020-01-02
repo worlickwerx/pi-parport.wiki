@@ -12,4 +12,4 @@ It was later discovered that the lack of line termination on v1 was a real probl
 
 This should be retested with v2 or v3 hardware.
 
-See also https://github.com/garlick/pi-parport/issues/6
+See also https://github.com/worlickwerx/pi-parport/issues/6
