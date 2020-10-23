@@ -13,3 +13,12 @@ It was later discovered that the lack of line termination on v1 was a real probl
 This should be retested with v2 or v3 hardware.
 
 See also https://github.com/worlickwerx/pi-parport/issues/6
+
+### EPSON Stylus Color 640 Inkjet Printer
+
+Status: **working**
+
+Hardware usd: v4
+Date: Oct 21 2020
+
+A quick test of printing an image worked very well.  However, when doing the test there were ink problems.  Note that this printer's inkjet cartridge is discontinued by the manufacturer, and the Ghostscript printer drivers are listed as deprecated.  Save the cartridges, use those inkjet refill and cleaning kits, and be ready to compile an old version of Ghostscript if needed in the future!
