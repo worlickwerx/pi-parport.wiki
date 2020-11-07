@@ -4,7 +4,7 @@ Here's a number of notable historic hacks or rare uses parallel ports were invol
 
 * IEEE 1284 Level II cables, signaling, and daisy chaining: Although the SN74LVC161284 chip is built to support this, virtually no one ever used this since PC parallel ports just used standard DB25 connectors, not Mini-Centronics.  Nevertheless, with circuit board modifications to expose the additional signal pins, these connectors can be used with a proper adapter.
 
-* LED control, tactile switches, simple external peripherals.  Now only for nostalgia, you can do the same with Raspberry Pi's GPIO pins directly.
+* LED control, tactile switches, simple external peripherals: Now only for nostalgia, you can do the same with Raspberry Pi's GPIO pins directly.
 
 * "Poor man's JTAG" or "Xilinx cable": <http://ciclamab.altervista.org/hard_corpo_jtag.htm>.  Except for nostalgia purposes, nowadays this is no longer as relevant since you can just wire directly to the Raspberry Pi's GPIO pins instead.
 
