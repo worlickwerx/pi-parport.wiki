@@ -6,7 +6,7 @@ Here's a number of notable historic hacks or rare uses parallel ports were invol
 
 * "Poor man's JTAG" or "Xilinx cable": <http://ciclamab.altervista.org/hard_corpo_jtag.htm>.  Except for nostalgia purposes, nowadays this is no longer as relevant since you can just wire directly to the Raspberry Pi's GPIO pins instead.
 
-* "Poor man's parallel SCSI": Some obscure folks may have created a poor man's SCSI adapter back in the day that just built combinatorial logic and resistors in front of a PC parallel port to connect to SCSI devices, but it's even simpler with the `pi-parport` board due to the SN74LVC161284 chip's support for IEEE 1284 Level II.  You could even argue that IEEE 1284 Level II is really just a "SCSI wannabe" that failed in the marketplace.
+* "Poor man's parallel SCSI": Some obscure folks may have created a poor man's SCSI adapter back in the day that just built combinatorial logic and resistors in front of a PC parallel port to connect to SCSI devices, but it's even simpler with the `pi-parport` board due to the SN74LVC161284 chip's support for IEEE 1284 Level II.  Some notable peripherals were designed to be able to attach via either SCSI or parallel port.  You could even argue that IEEE 1284 Level II is really just a "SCSI wannabe" that failed in the marketplace.
 
   Nevertheless, the RaSCSI board provides for a better Raspberry Pi SCSI interface.
 
