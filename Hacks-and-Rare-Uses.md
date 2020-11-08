@@ -1,6 +1,6 @@
 Here's a number of notable historic hacks or rare uses parallel ports were involved in, not all of them may be viable or tested with `pi-parport`.
 
-* Parallel port printer emulation: The SN74LVC161284 chip is actually designed for device-side use rather than host-side use, with an additional control signal, the `pi-parport` board could be used with parallel port printer emulator software.
+* Parallel port printer emulation: The SN74LVC161284 chip is actually designed for device-side use rather than host-side use, with an additional control signal, the `pi-parport` board could be used with parallel port printer emulator software.  Actually, it probably makes sense to wire the cable without the paper error signal since a virtual printer "never" runs out of paper.
 
 * IEEE 1284 Level II cables, signaling, and daisy chaining: Although the SN74LVC161284 chip is built to support this, virtually no one ever used this since PC parallel ports just used standard DB25 connectors, not Mini-Centronics.  Nevertheless, with circuit board modifications to expose the additional signal pins, these connectors can be used with a proper adapter.
 
