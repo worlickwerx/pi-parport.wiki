@@ -7,6 +7,29 @@ Recommended strategy at a glance:
 3. Reflow solder the surface-mount components
 4. Hand-solder the through-hole components
 
+## Required tools and materials at a glance
+
+If you are a solder paste ninja, all you need is a solder paste and conventional kitchen equipment.  The rest of us are going to need the assortment of general electronics hand-soldering tools.
+
+Recommended personal protective equipment:
+
+* Safety glasses
+* Cotton gloves
+* Hair net
+
+Required tools and materials:
+
+* pi-parport PCB and BOM (of course)
+* Magnifying optics
+* Fine tip SMD tweezers
+* Solder paste
+* Aluminium foil
+* Oven
+* Soldering iron, even a cheapo one will do
+* Solder (wire form factor)
+* Flux-coated copper braid desoldering wick
+* Flux
+
 ## Choose your solder
 
 This really depends on kinds of temperatures and chemicals you want to work with.  Chances are a novice will use different types of solder for the surface mount and through hole components.  Here's my main recommendations:
@@ -57,17 +80,17 @@ Precautions:
 
 * Solder paste is sensitive to atmospheric environmental effects.  For best results, even if you have "thermally stable" solder paste that can be stored at room temperature, you want to limit your time between first solder application and oven reflow to 1 hour.  You can do multiple reflows and paste applications if you'd otherwise exceed this time limit.  You might even consider wearing a face mask to prevent humidity from your breath from messing with your solder paste.  (There's still more things for me to learn about this particular dynamic.)
 
-  But if you fail on this deadline... and if the solder falls flat and bridges pads like crazy, no worries.  Apply flux and try the reflow again.  The flux will work its magic on getting the solder to flow back to where it is supposed to go.
+  But if you fail on this deadline... and if the solder falls flat and bridges pads like crazy, no worries.  Apply flux and try the reflow again.  The flux will work its magic on getting the solder to flow back to where it is supposed to go.  [LINK APPENDIX PHOTO]
 
-For all of the SOIC (half millimeter) surface-mount components, you can use your solder paste syringe to just deposit a small "blob" of solder paste.  The paste will be balled up, but think about applying the correct quantity so that it would thinly cover the pad well when the oven reflow causes it to spread out.  See the photo for an example of the correct amount to apply.  This has been verified from an actual build, though in the case of the EEPROM chip, you may want to use a little less than was depicted for better results.  Note that for all these components, the paste should be sticky enough to hold them in place so that you don't need to worry about them falling off if you turn the board sideways or upside down.
+For all of the SOIC (1.27 millimeter) surface-mount components, you can use your solder paste syringe to just deposit a small "blob" of solder paste.  The paste will be balled up, but think about applying the correct quantity so that it would thinly cover the pad well when the oven reflow causes it to spread out.  See the photo for an example of the correct amount to apply.  This has been verified from an actual build, though in the case of the EEPROM chip, you may want to use a little less than was depicted for better results.  Note that for all these components, the paste should be sticky enough to hold them in place so that you don't need to worry about them falling off if you turn the board sideways or upside down.
 
-However, for the SSOP chip, you will need to use a different technique.  Your goal is to apply solder paste as thinly across the pads as possible, and just smear two lines across each side of the chip.  The paste should visible cover the area so that it appears "gray" without holes.  Use your makeshift solder spreader to assist.  The trick here is that even though the paste as-applied is bridge, during reflow, surface tension will work its magic to break up most of the bridges when the solder is attracted to the metals and repelled from the soldermask.
+If you make mistakes with hand-applying solder paste, the best way to correct is to simply wipe off all solder paste with a paper towel in the proximate area and redo all the related connections.  For this reason, it is recommended to apply paste to all pads in close proximity before placing down any components on them.
 
-Keep in mind that the recommended quantity solder paste here will not be sticky enough to hold the SSOP chip onto the board if you turn the board sideways or upside down.  So, you want this to be the last surface-mount part you place on the board.  You can apply a little more if you want to ensure that, but keep in mind that any additional beyond this recommendation is excess solder that will have to be wicked away later.
+However, for the SSOP (half millimeter) chip, you will need to use a different technique.  Your goal is to apply solder paste as thinly across the pads as possible, and just smear two lines across each side of the chip.  The paste should visible cover the area so that it appears "gray" without holes.  Use your makeshift solder spreader to assist.  The trick here is that even though the paste as-applied is bridge, during reflow, surface tension will work its magic to break up most of the bridges when the solder is attracted to the metals and repelled from the soldermask.
+
+Keep in mind that the recommended quantity solder paste here will not be sticky enough to hold the SSOP chip onto the board if you turn the board sideways or upside down.  So, you want this to be the last surface-mount part you place on the board, after which you carefully handle the board to keep it horizontal.  You can apply a little more if you want to ensure that it stays in place when sideways and upside down, but keep in mind that any additional beyond this recommendation is excess solder that will have to be wicked away later.
 
 [INSERT PHOTO]
-
-If you make mistakes with hand-applying solder paste, the best way to correct is to simply wipe off all solder paste with a paper towel in the proximate area and redo all the related connections.
 
 ### Bake the board
 
@@ -101,7 +124,7 @@ Why should this work well?  When you open the oven door, the oven cools down as 
 
 This part is fairly easy with low-temperature solders like tin-lead or bismuth-tin-silver.  With lead-free solder, you will have to pay careful attention to proper use of flux, or else you will not be able to remove any solder.
 
-Check your surface-mount components for solder bridges.  If you've applied your paste correctly, you should almost never get solder bridges around the SOIC components, but the SSOP LPT chip will have a small number of solder bridges, in the range of 1-4.
+Visually check, with magnifying optics, your surface-mount components for solder bridges.  If you've applied your paste correctly, you should almost never get solder bridges around the SOIC components, but the SSOP chip will have a small number of solder bridges, in the range of 1-4.
 
 Simply use your soldering iron and flux-coated solder wick to wick away the excess solder.  The existing solder will reflow and break the bridges.
 
