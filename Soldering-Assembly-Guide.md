@@ -26,6 +26,7 @@ Required tools and materials:
 * Aluminium foil
 * Oven
 * Soldering iron, even a cheapo one will do
+* Soldering scour pad, even a cheapo damp paper towel will do, but a damp pure cellulose sponge or flux-coated brass wool is best
 * Solder (wire form factor)
 * Flux-coated copper braid desoldering wick
 * Flux
@@ -124,11 +125,11 @@ Why should this work well?  When you open the oven door, the oven cools down as 
 
 This part is fairly easy with low-temperature solders like tin-lead or bismuth-tin-silver.  With lead-free solder, you will have to pay careful attention to proper use of flux, or else you will not be able to remove any solder.
 
-Visually check, with magnifying optics, your surface-mount components for solder bridges.  If you've applied your paste correctly, you should almost never get solder bridges around the SOIC components, but the SSOP chip will have a small number of solder bridges, in the range of 1-4.
+Visually check, with magnifying optics, your surface-mount components for solder bridges.  Note that you will not be able to use electrical continuity tests because the ESD protection diodes in the integrated circuits make it appear as if all signal pins are bridge together when powered off.  If you've applied your paste correctly, you should almost never get solder bridges around the SOIC components, but the SSOP chip will have a small number of solder bridges, in the range of 1-4.
 
 Simply use your soldering iron and flux-coated solder wick to wick away the excess solder.  The existing solder will reflow and break the bridges.
 
-Standard component protection precautions, do not hold the soldering iron down for more than 3 seconds, but if fudge on that, absolutely no more than 5 seconds.  Well, come on, it's a rule of thumb, the point in hand is that if you can't get the solder to flow in a few seconds, there's something you're doing wrong that's preventing correct heat transfer and you should stop to prevent damage.
+Standard component protection precautions, do not hold the soldering iron down for more than 3 seconds, but if you fudge on that, absolutely no more than 5 seconds.  Well, come on, it's a rule of thumb, the point in hand is that if you can't get the solder to flow in a few seconds, there's something you're doing wrong that's preventing correct heat transfer and you should stop to prevent damage.
 
 [INSERT PHOTO, BEFORE AND AFTER]
 
@@ -140,7 +141,9 @@ Standard component protection precautions, do not hold the soldering iron down f
 
 * Materials: Solder (wire form factor)
 
-This part is pretty straightforward, not much needs to be said here.
+This part is pretty straightforward, not much needs to be said here.  Your finished board should look like this.
+
+[INSERT PHOTO]
 
 There is already lots of information on hand-soldering elsewhere on the Internet and that's typically not as much a point of complications for novices, so we won't cover this in much detail for this guide.  However, I will put forward a few key points and some of my personal opinion.
 
