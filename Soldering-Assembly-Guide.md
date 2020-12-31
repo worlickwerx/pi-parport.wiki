@@ -168,3 +168,23 @@ There is already lots of information on hand-soldering elsewhere on the Internet
 * There's lots of dispute on whether you should wear gloves or not when doing soldering.  I'll put this point forward, wearing thin cotton gloves does not impair your fingering ability very much, and it provides at least some layer of protection, so long as your gloves stay dry.  So this works best in conjunction with a brass wool soldering scour pad rather than a wet sponge for cleaning the soldering iron.
 
 * Depending on your hairstyle, it's also a good idea to wear a hair net to prevent stray hairs from getting stuck to the soldering iron tip.
+
+## Solder paste ninjas only: through-hole reflow
+
+If you do not want to hand-solder your through-hole connectors, you can instead use the through-hole reflow process.  This involves filling up your through-holes with solder paste.  There are many reasons why you need to be a "solder paste ninja" before attempting this process.
+
+* You must ensure that you use a low-temperature solder paste because the PBT insulator plastic on most through-hole connectors cannot withstand lead-free reflow soldering tempearture.
+
+* You must inject the solder paste into the through holes, which requires a syringe.
+
+* You must pump out a relatively large quantity of solder paste compared to surface-mount work, and this is usually difficult when doing by hand with a syringe.
+
+* You must work within time limits to get optimal effect.
+
+* It is easy to dispense less than the ideal quantity of paste, but if you dispense too much and you get bridges, that can be very hard to clean up.
+
+Nevertheless, if you take the challenge, here is my main recommendation.  Work as fast as you can, and make sure you fill up the through-holes completely and then have just a little bit more in so that there is a nice round meniscus on the opposite side of injection.  The side where you injected from, it is fine to have the paste wiped flat.  Absolutely make sure that there are no bridges in your paste, if there are, you must clean that up.  Then, bake.
+
+Here are some before and after photos where I got good results.
+
+[INSERT PHOTO]
