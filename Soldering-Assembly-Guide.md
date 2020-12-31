@@ -9,7 +9,7 @@ Recommended strategy at a glance:
 
 ## Required tools and materials at a glance
 
-If you are a solder paste ninja, all you need is a solder paste and conventional kitchen equipment.  The rest of us are going to need the assortment of general electronics hand-soldering tools.
+If you are a solder paste ninja, all you need is solder paste and conventional kitchen equipment.  The rest of us are going to need the assortment of general electronics hand-soldering tools.
 
 Recommended personal protective equipment:
 
