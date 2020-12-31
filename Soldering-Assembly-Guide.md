@@ -20,16 +20,27 @@ Recommended personal protective equipment:
 Required tools and materials:
 
 * pi-parport PCB and BOM (of course)
-* Magnifying optics
-* Fine tip SMD tweezers
-* Solder paste
-* Aluminium foil
-* Oven
-* Soldering iron, even a cheapo one will do
-* Soldering scour pad, even a cheapo damp paper towel will do, but a damp pure cellulose sponge or flux-coated brass wool is best
-* Solder (wire form factor)
-* Flux-coated copper braid desoldering wick
-* Flux
+
+* SMD:
+    * Magnifying optics
+    * Fine tip SMD tweezers
+    * Solder paste syringe
+    * Aluminium foil
+    * Oven (even a conventional kitchen oven will do)
+
+* Hand soldering:
+    * Soldering iron, even a cheapo one will do
+    * Soldering scour pad, even a cheapo damp paper towel will do, but a damp pure cellulose sponge or flux-coated brass wool is best
+    * Soldering fume extractor, can be a simple fan with activated carbon filter
+    * Solder (wire form factor)
+    * Flux-coated copper braid desoldering wick
+    * Flux
+
+Optional tools, depends on needs:
+
+* Diagonal cutter
+* "Pin vise" hand drill
+* 1/10 inch to 1/100 inch drill bits
 
 ## Choose your solder
 
@@ -69,9 +80,7 @@ Reflow soldering is divided into three main steps.
 
 * Recommended personal protective equipment: Safety glasses
 
-* Required tools: Magnifying optics, fine-tip SMD tweezers, makeshift solder paste spreader (small piece of aluminium foil folded to make a small spreader)
-
-* Materials: Solder paste syringe.
+* Required tools and materials: See SMD tools and materials list
 
 Precautions:
 
@@ -87,7 +96,7 @@ For all of the SOIC (1.27 millimeter) surface-mount components, you can use your
 
 If you make mistakes with hand-applying solder paste, the best way to correct is to simply wipe off all solder paste with a paper towel in the proximate area and redo all the related connections.  For this reason, it is recommended to apply paste to all pads in close proximity before placing down any components on them.
 
-However, for the SSOP (half millimeter) chip, you will need to use a different technique.  Your goal is to apply solder paste as thinly across the pads as possible, and just smear two lines across each side of the chip.  The paste should visible cover the area so that it appears "gray" without holes.  Use your makeshift solder spreader to assist.  The trick here is that even though the paste as-applied is bridge, during reflow, surface tension will work its magic to break up most of the bridges when the solder is attracted to the metals and repelled from the soldermask.
+However, for the SSOP (half millimeter) chip, you will need to use a different technique.  Your goal is to apply solder paste as thinly across the pads as possible, and just smear two lines across each side of the chip.  The paste should visible cover the area so that it appears "gray" without holes.  Use your makeshift solder spreader to assist, you can make this by folding up a small piece of aluminium foil, as shown in the photo.  The trick here is that even though the paste as-applied is bridge, during reflow, surface tension will work its magic to break up most of the bridges when the solder is attracted to the metals and repelled from the soldermask.
 
 Keep in mind that the recommended quantity solder paste here will not be sticky enough to hold the SSOP chip onto the board if you turn the board sideways or upside down.  So, you want this to be the last surface-mount part you place on the board, after which you carefully handle the board to keep it horizontal.  You can apply a little more if you want to ensure that it stays in place when sideways and upside down, but keep in mind that any additional beyond this recommendation is excess solder that will have to be wicked away later.
 
@@ -96,6 +105,8 @@ Keep in mind that the recommended quantity solder paste here will not be sticky 
 ### Bake the board
 
 * Recommended personal protective equipment: Safety glasses
+
+* If you have a kitchentop hood for that can be used for fume extraction, use it.
 
 * Required tools: Oven (even a conventional kitchen oven will do), oven pan
 
@@ -117,11 +128,9 @@ Why should this work well?  When you open the oven door, the oven cools down as 
 
 ### Remove excess solder with solder wick
 
-* Recommended personal protective equipment: Safety glasses
+* Recommended personal protective equipment: Safety glasses, soldering fume extractor
 
-* Required tools: Soldering iron, even a cheapo one will do
-
-* Materials: Flux-coated copper braid solder wick
+* Required tools and materials: See hand soldering tools and materials list
 
 This part is fairly easy with low-temperature solders like tin-lead or bismuth-tin-silver.  With lead-free solder, you will have to pay careful attention to proper use of flux, or else you will not be able to remove any solder.
 
@@ -135,11 +144,9 @@ Standard component protection precautions, do not hold the soldering iron down f
 
 ## Hand-solder the through-hole components
 
-* Recommended personal protective equipment: Safety glasses
+* Recommended personal protective equipment: Safety glasses, soldering fume extractor
 
-* Required tools: Soldering iron, even a cheapo one will do
-
-* Materials: Solder (wire form factor)
+* Required tools and materials: See hand soldering tools and materials list
 
 This part is pretty straightforward, not much needs to be said here.  Your finished board should look like this.
 
