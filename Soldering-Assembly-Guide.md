@@ -14,6 +14,7 @@ If you are a solder paste ninja, all you need is a solder paste and conventional
 Recommended personal protective equipment:
 
 * Safety glasses
+* Soldering fume extractor, can be a simple fan with activated carbon filter
 * Cotton gloves
 * Hair net
 
@@ -31,7 +32,6 @@ Required tools and materials:
 * Hand soldering:
     * Soldering iron, even a cheapo one will do
     * Soldering scour pad, even a cheapo damp paper towel will do, but a damp pure cellulose sponge or flux-coated brass wool is best
-    * Soldering fume extractor, can be a simple fan with activated carbon filter
     * Solder (wire form factor)
     * Flux-coated copper braid desoldering wick
     * Flux
