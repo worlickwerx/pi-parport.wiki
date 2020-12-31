@@ -82,6 +82,8 @@ Reflow soldering is divided into three main steps.
 
 * Required tools and materials: See SMD tools and materials list
 
+* Have your BOM on hand so that you can match the proper components with their reference designator.
+
 Precautions:
 
 * Remember that these components are somewhat ESD-sensitive, so you want to take some measures to work in an ESD-safe space.  For the most part, this will simply be keeping parts in their ESD packaging, picking them up with tweezers, and avoiding touching the contacts.  Simply take some sane measures to avoid your body transferring up lots of static to your components, like making sure to sit still for a few seconds and touch a metal table edge after walking across a carpet (or any floor), etc.
@@ -91,6 +93,13 @@ Precautions:
 * Solder paste is sensitive to atmospheric environmental effects.  For best results, even if you have "thermally stable" solder paste that can be stored at room temperature, you want to limit your time between first solder application and oven reflow to 1 hour.  You can do multiple reflows and paste applications if you'd otherwise exceed this time limit.  You might even consider wearing a face mask to prevent humidity from your breath from messing with your solder paste.  (There's still more things for me to learn about this particular dynamic.)
 
   But if you fail on this deadline... and if the solder falls flat and bridges pads like crazy, no worries.  Apply flux and try the reflow again.  The flux will work its magic on getting the solder to flow back to where it is supposed to go.  [LINK APPENDIX PHOTO]
+
+At a glance:
+
+1. Apply paste to the SOIC (1.27 millimeter) pads
+2. Place the SOIC components
+3. Apply paste to the SSOP (half millimeter) pads
+4. Place the SSOP chip
 
 For all of the SOIC (1.27 millimeter) surface-mount components, you can use your solder paste syringe to just deposit a small "blob" of solder paste.  The paste will be balled up, but think about applying the correct quantity so that it would thinly cover the pad well when the oven reflow causes it to spread out.  See the photo for an example of the correct amount to apply.  This has been verified from an actual build, though in the case of the EEPROM chip, you may want to use a little less than was depicted for better results.  Note that for all these components, the paste should be sticky enough to hold them in place so that you don't need to worry about them falling off if you turn the board sideways or upside down.
 
