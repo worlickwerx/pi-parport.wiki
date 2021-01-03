@@ -147,7 +147,7 @@ Visually check, with magnifying optics, your surface-mount components for solder
 
 Simply use your soldering iron and flux-coated solder wick to wick away the excess solder.  The existing solder will reflow and break the bridges.
 
-Standard component protection precautions, do not hold the soldering iron down for more than 3 seconds, but if you fudge on that, absolutely no more than 5 seconds.  Well, come on, it's a rule of thumb, the point in hand is that if you can't get the solder to flow in a few seconds, there's something you're doing wrong that's preventing correct heat transfer and you should stop to prevent damage.
+Standard component protection precautions, do not hold the soldering iron down for more than 3 seconds, but if you fudge on that, absolutely no more than 5 seconds.  Well, come on, it's a rule of thumb, the point in hand is that if you can't get the solder to flow in a few seconds, there's something you're doing wrong that's preventing correct heat transfer and you should stop to prevent damage.  Perhaps more important, though, this precaution is also intended to protect the PCB itself: too much heat to the PCB can weaken the pad bonding and increase the risk of lifting pads, tearing traces, or damaging internal layers.
 
 [INSERT PHOTO, BEFORE AND AFTER]
 
