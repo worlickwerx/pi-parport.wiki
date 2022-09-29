@@ -2,7 +2,7 @@
 
 Status: **tentatively working**
 
-Hardware used: v1 milled prototype
+Hardware used: v1 milled prototype  
 Date: 6 Aug 2017
 
 A quick test sort of worked, possibly with some small amount of data loss.
@@ -18,7 +18,7 @@ See also https://github.com/worlickwerx/pi-parport/issues/6
 
 Status: **working**
 
-Hardware usd: v4
+Hardware used: v4  
 Date: Oct 21 2020
 
 A quick test of printing an image worked very well.  However, when doing the test there were ink problems.  Note that this printer's inkjet cartridge is discontinued by the manufacturer, and the Ghostscript printer drivers are listed as deprecated.  Save the cartridges, use those inkjet refill and cleaning kits, and be ready to compile an old version of Ghostscript if needed in the future!
